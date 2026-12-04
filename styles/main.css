@@ -137,6 +137,12 @@ article[class~="x:prose"] hr {
   opacity: 0.25;
 }
 
+@media (max-width: 640px) {
+  article[class~="x:prose"] {
+    padding-inline: 1.25rem;
+  }
+}
+
 .nav-line .nav-link {
   color: #69778c;
 }
