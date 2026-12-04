@@ -74,8 +74,67 @@ img.next-image {
   margin: 0;
 }
 
-.prose a {
-  color: #0074de;
+article[class~="x:prose"] a {
+  color: var(--tw-prose-headings);
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+}
+
+article[class~="x:prose"] a[target="_blank"] > svg {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  vertical-align: -0.125em;
+  color: inherit;
+}
+
+article[class~="x:prose"] h1 {
+  margin: 0 0 0.5em;
+  font-size: 2.25em;
+  font-weight: 700;
+  line-height: 1.1;
+}
+
+article[class~="x:prose"] h2 {
+  margin: 2em 0 1em;
+  font-size: 1.5em;
+  font-weight: 700;
+  line-height: 1.333;
+}
+
+article[class~="x:prose"] h3 {
+  margin: 1.6em 0 0.6em;
+  font-size: 1.25em;
+  font-weight: 600;
+  line-height: 1.6;
+}
+
+article[class~="x:prose"] p {
+  margin: 1.25em 0;
+}
+
+article[class~="x:prose"] ul,
+article[class~="x:prose"] ol {
+  margin: 1.25em 0;
+  padding-inline-start: 1.625em;
+}
+
+article[class~="x:prose"] ul {
+  list-style-type: disc;
+}
+
+article[class~="x:prose"] ol {
+  list-style-type: decimal;
+}
+
+article[class~="x:prose"] li + li {
+  margin-top: 0.5em;
+}
+
+article[class~="x:prose"] hr {
+  margin: 3em 0;
+  border-top: 1px solid currentColor;
+  opacity: 0.25;
 }
 
 .nav-line .nav-link {

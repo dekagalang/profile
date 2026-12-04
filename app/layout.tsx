@@ -2,9 +2,9 @@ import { Footer, Layout, Navbar, ThemeSwitch } from "nextra-theme-blog";
 import { Head } from "nextra/components";
 import { getPageMap } from "nextra/page-map";
 import type { ReactNode } from "react";
+import "../styles/global.css";
 import "nextra-theme-blog/style.css";
 import "../styles/main.css";
-import "../styles/global.css";
 
 const siteTitle = "My Profile - Deka Galang Permadi";
 const siteDescription =
