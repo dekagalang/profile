@@ -81,3 +81,11 @@ img.next-image {
 .nav-line .nav-link {
   color: #69778c;
 }
+
+footer {
+  margin-top: 8rem;
+}
+
+footer a {
+  float: right;
+}
